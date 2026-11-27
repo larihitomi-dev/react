@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import RefExample from "./RefExample";
+import RefExample from "./RefExample.jsx";
 
 function App() {
   let variable = 0

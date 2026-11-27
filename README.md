@@ -15,3 +15,14 @@ Esse repositório foi criado para documentar meus estudos e práticas do framewo
 - Fragment
 - Reutilizando componentes
 - Props
+- Props com rest param
+- Eventos do javascript no react
+- useState
+- useEffect
+- useRef
+- Requisições HTTP cpm useEffect
+- useContext
+- Sigle Pages Applications (SPAs)
+- react-router-dom para criar SPAs
+- Parâmetros da URL
+- Data Fetching e Erros
