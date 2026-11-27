@@ -19,7 +19,7 @@ export default function Profile(props) {
         <span>Name: </span>
         {props.name}
         <button
-        className={styles.followButton}
+        className={styles.followButton} 
         onClick={handleClick}
         >
           {followText}
