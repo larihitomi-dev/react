@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-import './App.css'
+
 
 function Counter() {
   let [counter, setCounter] = useState(0)
